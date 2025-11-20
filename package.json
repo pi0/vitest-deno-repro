@@ -3,6 +3,6 @@
     "test": "vitest"
   },
   "dependencies": {
-    "vitest": "^4.0.6"
+    "vitest": "4.0.10"
   }
 }
